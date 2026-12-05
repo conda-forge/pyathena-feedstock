@@ -1,6 +1,6 @@
 context:
   name: pyathena
-  version: "4.4.0"
+  version: "5.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyathena-${{ version }}.tar.gz
-  sha256: 82468010c7ca6255776c03ab41a0cd422c25913be3eef27f1ca8aef077616f3b
+  sha256: cc5fb84634359e1a1f50c5c6e9db0b2e51ec97df119309af9a72621d3a4046ec
 
 build:
   noarch: python
@@ -23,8 +23,8 @@ requirements:
     - hatch-vcs
   run:
     - python >=${{ python_min }}
-    - boto3 >=1.43.31
-    - botocore >=1.43.31
+    - boto3 >=1.44.17
+    - botocore >=1.44.17
     - tenacity >=8.0.1
     - fsspec >=2026.9.0
     - python-tzdata >=2024.2
