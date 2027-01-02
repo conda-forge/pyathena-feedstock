@@ -1,6 +1,6 @@
 context:
   name: pyathena
-  version: "5.0.1"
+  version: "5.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyathena-${{ version }}.tar.gz
-  sha256: 00ae2d42cc0ebe1d748350aba5308c0219e2ee767be71181547239726f2fbba6
+  sha256: ef0290adfc7505bbffa39d5558e9fb5612a7061966d78312e89b3e6a3d3e4e0d
 
 build:
   noarch: python
